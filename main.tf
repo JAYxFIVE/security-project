@@ -2,7 +2,7 @@ data "terraform_remote_state" "security_project" {
   backend = "remote"
 
   config = {
-    orginization = "terraformlabs-org"
+    organization = "terraformlabs-org"
     
     workspaces = {
       name = "network-project"
